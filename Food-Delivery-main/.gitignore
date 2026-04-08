@@ -1,0 +1,11 @@
+node_modules
+.env
+dist
+build
+.DS_Store
+db_local/*.json
+!db_local/users.json
+!db_local/orders.json
+# Note: I'm keeping users.json and orders.json as samples if you want them on GitHub, 
+# but usually we exclude them. For now, I'll exclude everything.
+db_local/
